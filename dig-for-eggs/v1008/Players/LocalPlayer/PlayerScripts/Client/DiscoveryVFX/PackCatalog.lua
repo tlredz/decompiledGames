@@ -1,0 +1,40 @@
+return {
+	TranscendentRift = { Radius = 9 },
+	ZeroEclipse = { Radius = 5.5 },
+	UnfathomableCosmos = { Radius = 3.8 },
+	LootShine = { Row = 21, Source = "Loot Shine I", Radius = 2.4, Lift = 0.85 },
+	LootGleam = { Row = 21, Source = "Loot Shine II", Radius = 2.8, Lift = 0.8 },
+	LootRays = { Row = 21, Source = "Loot Shine III", Radius = 4.8 },
+	RoyalShine = { Row = 21, Source = "Loot Shine V", Radius = 6 },
+	MagicEssence = { Row = 18, Source = "Magic Essence", Radius = 2 },
+	MineralSwirls = { Row = 25, Source = "Wind Rings I", Radius = 2.5 },
+	AmberSwirls = { Row = 29, Source = "Crescent Swirls II", Radius = 3.6 },
+	StaticOrb = { Row = 8, Source = "3D Static Orb", Radius = 1.3 },
+	Wisps = { Row = 20, Source = "Wisps", Radius = 5 },
+	SpiritWisps = { Row = 23, Source = "Demonic Wisps", Radius = 3 },
+	CrimsonRift = { Row = 26, Source = "Abyssal Blood Rift", Radius = 3 },
+	CoreFlame = { Row = 10, Source = "CoreFlame", Radius = 5.5 },
+	Vortex = { Row = 24, Source = "Vortex", Radius = 2.8 },
+	Singularity = { Row = 31, Source = "Singularity Implosion", Radius = 5.5 },
+	CelestialSpiral = { Row = 29, Source = "Celestial Spiral", Radius = 3.8 },
+	EnergySurge = { Row = 15, Source = "Energy Surge", Radius = 5.5 },
+	Radiance = { Row = 16, Source = "Radiance", Radius = 5 },
+	CoreStar = { Row = 30, Source = "Core Star Remnant", Radius = 5.5 },
+	FrostImpact = { Row = 20, Source = "Frost Impact ", Radius = 5 },
+	SummonOrb = { Row = 29, Source = "Summon III", Radius = 5 },
+	CelestialNova = { Aura = "BZ1 Celestial Nova", Group = "Auras", Part = "Blue", Radius = 6.5 },
+	Sunburst = {
+		Aura = "BZ1 Sunburst Invoke",
+		Group = "Combat Skills",
+		Part = "BZ1 VFX PART",
+		Highest = true,
+		Companion = "Inner",
+		Radius = 11
+	},
+	EtherAscension = {
+		Aura = "BZ1 Ether Caller",
+		Group = "Combat Skills",
+		Part = "Circle",
+		Radius = 10.5
+	}
+}

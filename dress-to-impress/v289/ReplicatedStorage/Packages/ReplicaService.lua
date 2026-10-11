@@ -1,0 +1,1 @@
+return require(script.Parent._Index["kurookku_replicaservice@0.1.3"].replicaservice)

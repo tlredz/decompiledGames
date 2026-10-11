@@ -1,0 +1,1 @@
+return { Dictionary = require(script.Dictionary) }

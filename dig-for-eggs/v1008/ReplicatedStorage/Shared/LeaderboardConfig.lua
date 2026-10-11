@@ -1,0 +1,20 @@
+return table.freeze({
+	StoreName = "DAH_CashPerSecond_v1",
+	DigStoreName = "DAH_DigPower_v1",
+	Scope = "global",
+	KeyPrefix = "Player_",
+	CashStat = "Cash/s",
+	DigStat = "Dig Power",
+	SaveInterval = 60,
+	RefreshInterval = 60,
+	CacheName = "DAH_LeaderboardSnapshots_v1",
+	CachePollInterval = 30,
+	CacheLeaseSeconds = 120,
+	CacheLifetime = 600,
+	MaxReadBackoff = 300,
+	TopCount = 100,
+	FolderName = "GlobalLeaderboards",
+	BoardTag = "GlobalLeaderboardBoard",
+	ViewDistance = 180,
+	MaxScore = 1e999
+})

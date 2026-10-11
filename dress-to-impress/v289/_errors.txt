@@ -1,0 +1,7 @@
+==================== DECOMPILE ERRORS ====================
+Game: DTI: Casual Server (v289)
+Total problems: 1
+
+#1 [DECOMPILE] ReplicatedStorage.Packages._Index.gameanalytics_gameanalytics-sdk@2.2.6.gameanalytics-sdk.GameAnalytics.Events
+    file:  decompiledGames/dti-casual-server/v289/ReplicatedStorage/Packages/_Index/gameanalytics_gameanalytics-sdk@2/2/6/gameanalytics-sdk/GameAnalytics/Events.lua
+    error: bad request: control-flow structuring failed: residual goto/label would be invalid Luau (HTTP 400)

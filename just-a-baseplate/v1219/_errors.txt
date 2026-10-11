@@ -1,0 +1,5 @@
+==================== DECOMPILE ERRORS ====================
+Game: [UP] Just a baseplate. (v1219)
+Total problems: 0
+
+No errors. Everything decompiled successfully.

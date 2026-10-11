@@ -1,0 +1,5 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local child = ReplicatedStorage:WaitForChild(script.Name)
+child:WaitForChild("Shared")
+child:WaitForChild("Client")
+require(child.Client.Startup)

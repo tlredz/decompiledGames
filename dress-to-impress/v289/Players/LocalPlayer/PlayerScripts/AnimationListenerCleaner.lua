@@ -1,0 +1,8 @@
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local DataController = require(ReplicatedStorage.Client.Controllers.DataController)
+DataController:WaitForMyReplica()
+local TestModule = require(script:WaitForChild("TestModule"))
+Players.LocalPlayer.CharacterRemoving:Connect(function(_)
+	TestModule:ClearConnections()
+end)

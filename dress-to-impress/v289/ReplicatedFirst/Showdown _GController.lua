@@ -1,0 +1,9 @@
+_G.Sounds = {}
+_G.Sounds.Pop = script:WaitForChild("Pop")
+_G.Sounds.Click = script:WaitForChild("Click")
+_G.Sounds.Notification = script:WaitForChild("Notification")
+_G.Sounds.PosNotif = script:WaitForChild("PosNotif")
+_G.Sounds.Vote = script:WaitForChild("Vote")
+_G.Sounds.Swoosh = script:WaitForChild("Swoosh")
+_G.Sounds.StyleStar = script:WaitForChild("StyleStar")
+_G.Sounds.Eliminated = script:WaitForChild("Eliminated")

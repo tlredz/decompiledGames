@@ -1,0 +1,23 @@
+return {
+	DisplayName = "DONUT ASCENSION",
+	DurationSeconds = 30,
+	SlamSeconds = 2.55,
+	CaptureAttribute = "LiveOverdriveCaptureId",
+	CaptureLateToleranceSeconds = 0.75,
+	LiftHeight = 180,
+	LiftSeconds = 10.5,
+	BeamWidth = 4.2,
+	BeamSegments = 14,
+	BoltFlickerSeconds = 0.08,
+	ThunderMinSeconds = 5,
+	ThunderMaxSeconds = 9,
+	SkyColor = Color3.fromRGB(70, 28, 135),
+	AmbientColor = Color3.fromRGB(95, 62, 155),
+	OutdoorAmbientColor = Color3.fromRGB(120, 92, 175),
+	FogColor = Color3.fromRGB(42, 21, 88),
+	FogEnd = 2100,
+	BoltColor = Color3.fromRGB(185, 220, 255),
+	ApexColor = Color3.fromRGB(255, 224, 105),
+	ForgeColor = Color3.fromRGB(140, 95, 255),
+	VignetteColor = Color3.fromRGB(115, 75, 230)
+}

@@ -1,0 +1,21 @@
+return {
+	ImpactRestSeconds = 3,
+	MiningSwingAnimationId = "rbxassetid://119408402219578",
+	MiningSwingAnimationSpeed = 1 / 3,
+	SwingHoldTailSeconds = 1 / 60,
+	SwingRecoverySeconds = 0.45,
+	MiningSwingImpactSeconds = 2.55,
+	RumbleSoundId = "rbxassetid://115012027225541",
+	RumbleSoundVolume = 1.5,
+	RumbleSoundPlaybackSpeed = 1,
+	RumbleFadeSeconds = 0.6,
+	SwingSoundId = "rbxassetid://137964779511233",
+	SwingSoundVolume = 1.6,
+	SwingSoundPlaybackSpeed = 1,
+	HammerHitSoundId = "rbxassetid://138533090376585",
+	HammerHitSoundVolume = 1.8,
+	HammerHitSoundPlaybackSpeed = 1,
+	ImpactSoundId = "rbxassetid://139800881181209",
+	ImpactSoundVolume = 2.1,
+	ImpactSoundPlaybackSpeed = 0.72
+}

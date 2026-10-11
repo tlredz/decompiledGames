@@ -1,0 +1,1 @@
+return require(script.Parent._Index["raild3x_remotecomponent@0.1.3"].remotecomponent)

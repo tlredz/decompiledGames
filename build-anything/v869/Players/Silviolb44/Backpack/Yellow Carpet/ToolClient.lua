@@ -1,0 +1,17 @@
+local parent = script.Parent
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local place = ReplicatedStorage:WaitForChild("Events"):WaitForChild("Place")
+ReplicatedStorage:WaitForChild("Events"):WaitForChild("RequestGamepass")
+local placementHandler = require(ReplicatedStorage:WaitForChild("Modules"):WaitForChild("placementHandler"))
+local v = placementHandler.new()
+ReplicatedStorage:WaitForChild("Blocks")
+local LocalPlayer = game.Players.LocalPlayer
+parent.Equipped:Connect(function()
+	v:activate(tostring(parent.Name), nil, nil)
+end)
+parent.Unequipped:Connect(function()
+	v:cancel()
+end)
+parent.Activated:Connect(function()
+	v:place(place)
+end)

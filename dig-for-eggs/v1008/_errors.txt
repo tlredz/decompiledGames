@@ -1,0 +1,5 @@
+==================== DECOMPILE ERRORS ====================
+Game: Dig For Eggs (v1008)
+Total problems: 0
+
+No errors. Everything decompiled successfully.
